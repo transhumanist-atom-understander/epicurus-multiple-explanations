@@ -31,10 +31,10 @@ When someone isn't taking what they're saying too seriously, I think I should me
 Of course, sometimes a claim is well-founded after all.
 
 Epicurus was not always able to notice well-supported claims.
-His letter to Pythocles looks great as long as he's talking about weather phenomena like lightning.
-But it looks bad whenever it touches on astronomy, which was impressive even in his time.
+His letter to Pythocles looks great as long as he's talking about weather phenomena like lightning, which the ancient Greeks did not understand.
+But ancient astronomy was impressive.
 
-For example, Epicurus says that maybe the moon has its own light, and maybe it reflects the light of the sun.
+Epicurus says that maybe the moon has its own light, and maybe it reflects the light of the sun.
 Reasonable, right?
 But if it's reflected sunlight, then the illuminated part of the moon should always be facing the sun.
 And it is; an enormous unexplained coincidence if the moon is just glowing.
